@@ -12,7 +12,7 @@ export function Hero() {
       <div className="container px-4 md:px-6 z-10">
         <AnimatedWrapper>
           <h1 className="text-4xl font-bold tracking-tighter sm:text-6xl md:text-7xl lg:text-8xl">
-            Multiverse Portfolio
+            Vector and Vertex
           </h1>
         </AnimatedWrapper>
         <AnimatedWrapper>

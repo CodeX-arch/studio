@@ -5,7 +5,7 @@ import { Footer } from '@/components/layout/footer';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Multiverse Portfolio',
+  title: 'Vector and Vertex',
   description: 'A showcase of 3D Design and Programming projects.',
 };
 

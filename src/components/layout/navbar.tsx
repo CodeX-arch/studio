@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { Gem, Menu, X } from 'lucide-react';
+import { Component, Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
@@ -20,8 +20,8 @@ export function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
-          <Gem className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline text-lg">Multiverse</span>
+          <Component className="h-6 w-6 text-primary" />
+          <span className="font-bold font-headline text-lg">Vector and Vertex</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
@@ -48,8 +48,8 @@ export function Navbar() {
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-8">
                      <Link href="/" className="flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
-                        <Gem className="h-6 w-6 text-primary" />
-                        <span className="font-bold font-headline text-lg">Multiverse</span>
+                        <Component className="h-6 w-6 text-primary" />
+                        <span className="font-bold font-headline text-lg">Vector and Vertex</span>
                       </Link>
                   </div>
                   <nav className="flex flex-col gap-6">
